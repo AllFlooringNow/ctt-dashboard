@@ -12,10 +12,11 @@ from datetime import date
 
 HTML = "index.html"
 
-# Jan..Oct 2026 finalized Amazon gross sales (dashboard history rows)
+# Jan..Nov 2026 finalized Amazon gross sales (dashboard history rows)
 # Oct 2026 final added Nov 1 rollover: $106,643.60 sales / $25,633.78 profit
-JAN_SEP_SALES = [68287, 69898, 90763, 96869, 100977, 103913, 91095, 95979, 99432, 106643.60]
-JAN_SEP_PROFIT = [14135, 14496, 20495, 20639, 20232, 22798, 18738, 21974, 20642, 25633.78]
+# Nov 2026 final added Dec 1 rollover: $99,102.68 sales / $21,793.29 profit
+JAN_SEP_SALES = [68287, 69898, 90763, 96869, 100977, 103913, 91095, 95979, 99432, 106643.60, 99102.68]
+JAN_SEP_PROFIT = [14135, 14496, 20495, 20639, 20232, 22798, 18738, 21974, 20642, 25633.78, 21793.29]
 GOAL_TOTAL = 1_000_000
 MONTHLY_TARGET = 83_333
 
@@ -229,6 +230,8 @@ def main():
             html = set_by_id(html, eid, money(s[sk][pk]))
     if "lastmonth" in s and "profit" in s["lastmonth"]:
         html = set_by_id(html, "shopify-kpi-lastmonth-sub", f"{money(s['lastmonth']['profit'])} profit")
+    if "mtd" in s and "orders" in s["mtd"]:
+        html = set_by_id(html, "shopify-kpi-mtdsales-sub", f"{num(s['mtd']['orders'])} orders")
     if "ytd" in s and "orders" in s["ytd"]:
         html = set_by_id(html, "shopify-kpi-ytdsales-sub", f"{num(s['ytd']['orders'])} orders · 2026")
 
