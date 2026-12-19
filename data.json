@@ -1,1 +1,136 @@
-{"acos":40.25,"amazon":{"mtd":{"ad_spend":1628.03,"orders":287,"profit":1483.28,"sales":8221.95,"units":322},"today":{"ad_spend":0.0,"orders":6,"profit":48.89,"sales":118.94,"units":6},"yesterday":{"ad_spend":542.95,"orders":95,"profit":428.66,"sales":2658.98,"units":102}},"awd":[5616,1056,584,0,99,78,0],"bsr_flooring":3,"bsr_tools":5080,"cogs":[3.17,6.35,8.17,18.0,15.23,28.55,28.55],"conversion":31.1,"days_cover":[null,null,null,null,null,112,834],"days_reorder":[0,235,0,120,773,489,954],"days_supply":30,"inventory":[3247,471,161,57,46,59,25],"mtd_label":"Dec 1–4","note":"Dec 3 (Thu): $2,658.98 / 102 units, margin 16.12% - thin day again. Dec MTD ACOS 40.25% (PPC page, Dec 1-4) way over 28% target; TACOS 19.80% over 18%; MTD margin 18.04% under 20% floor. Walmart Dec 3 $313.84 / $133.68; YTD $49,688.46 - $311.54 short of $50K. Shopify Dec 3 $0 / 0 orders. Sellerboard red-flagged hero + 2in3 + 4in3 '0 days left / order in 0d' again - known false-flag pattern (hero FBA 3,247; auto-replenishment on), no stockout alarm. BSR flooring/reviews/velocity/refund/conversion carried over (Amazon blocks automated listing reads). AWD carried over (Sellerboard feed stale). PPC-page MTD ad spend $1,608.51 vs tile $1,628.03 (tile figure used).","prev_month_final":null,"refund_rate":3.44,"refund_returns":"260 returns / 90-day avg (Amazon FBA)","reviews":1430,"reviews_weekly":"+20 this week ↑","run_date":"2026-12-04","shopify":{"lastmonth":{"profit":631.57,"sales":1468.77},"mtd":{"orders":5,"profit":105.73,"sales":245.89},"today":{"orders":0,"profit":0.0,"sales":0.0},"yesterday":{"orders":0,"profit":0.0,"sales":0.0},"ytd":{"orders":369,"profit":5653.33,"sales":13147.29}},"tacos":19.8,"today_label":"Dec 4","walmart":{"mtd":{"ad_spend":65.73,"orders":33,"profit":231.91,"sales":705.32,"units":31},"today":{"ad_spend":0.0,"orders":1,"profit":6.47,"sales":19.99,"units":1},"yesterday":{"ad_spend":0.0,"orders":14,"profit":133.68,"sales":313.84,"units":14},"ytd_sales":49688.46},"yesterday_label":"Dec 3"}
+{
+  "acos": 29.58,
+  "amazon": {
+    "today": {
+      "sales": 1723.48,
+      "units": 72,
+      "orders": 66,
+      "profit": 389.64,
+      "ad_spend": 254.26
+    },
+    "yesterday": {
+      "sales": 2920.12,
+      "units": 90,
+      "orders": 82,
+      "profit": 461.07,
+      "ad_spend": 568.59
+    },
+    "mtd": {
+      "sales": 54166.9,
+      "units": 1937,
+      "orders": 1719,
+      "profit": 12884.06,
+      "ad_spend": 9215.18
+    }
+  },
+  "awd": [
+    2280,
+    768,
+    408,
+    0,
+    103,
+    78,
+    0
+  ],
+  "bsr_flooring": 3,
+  "bsr_tools": 4322,
+  "cogs": [
+    3.17,
+    6.35,
+    8.17,
+    18.0,
+    15.23,
+    28.55,
+    28.55
+  ],
+  "conversion": 31.1,
+  "days_cover": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    43,
+    32
+  ],
+  "days_reorder": [
+    176,
+    253,
+    366,
+    67,
+    156,
+    212,
+    121
+  ],
+  "days_supply": 58,
+  "inventory": [
+    2212,
+    319,
+    87,
+    26,
+    29,
+    44,
+    16
+  ],
+  "mtd_label": "Dec 1\u201318",
+  "note": "Dec 17: $2,920.12 / 90 units, margin 15.79%, ad spend $568.59, refunds 12 / -$402.99. Dec 18 evening: $1,723.48 / 72 units, margin 22.61%, refunds 6 / -$159.22. Dec MTD margin 23.79% above 20% floor; ACOS 29.58% over 28% target; TACOS 17.01% under 18%. Walmart Dec 17 $157.95 / $82.24; Dec 18 $79.96 / $28.28; YTD $53,358.67. Shopify Dec 17 $0; Dec 18 $171.97 / 3 orders. Hero FBA 2,212 / AWD 2,280. 4in3 FBA 26 / 0 AWD \u2014 port shipment covers, reorder decision ~Jan 8. BSR tools 4,322. Prices: 2in3 $54.99, 4in3 $99.99 (Sellerboard stale $57.99/$109.99 ignored).",
+  "prev_month_final": null,
+  "refund_rate": 3.44,
+  "refund_returns": "260 returns / 90-day avg (Amazon FBA)",
+  "reviews": 1430,
+  "reviews_weekly": "+20 this week \u2191",
+  "run_date": "2026-12-18",
+  "shopify": {
+    "lastmonth": {
+      "profit": 631.57,
+      "sales": 1468.77
+    },
+    "mtd": {
+      "sales": 1416.46,
+      "orders": 36,
+      "profit": 608.88
+    },
+    "today": {
+      "sales": 171.97,
+      "orders": 3,
+      "profit": 73.95
+    },
+    "yesterday": {
+      "sales": 0,
+      "orders": 0,
+      "profit": 0
+    },
+    "ytd": {
+      "sales": 14317.86,
+      "orders": 400,
+      "profit": 6156.68
+    }
+  },
+  "tacos": 17.01,
+  "today_label": "Dec 18",
+  "walmart": {
+    "today": {
+      "sales": 79.96,
+      "profit": 28.28,
+      "ad_spend": 0,
+      "orders": 4,
+      "units": 4
+    },
+    "yesterday": {
+      "sales": 157.95,
+      "profit": 82.24,
+      "ad_spend": 64.61,
+      "orders": 6,
+      "units": 7
+    },
+    "mtd": {
+      "sales": 4395.52,
+      "profit": 1221.4,
+      "ad_spend": 785.65,
+      "orders": 149,
+      "units": 159
+    },
+    "ytd_sales": 53358.67
+  },
+  "yesterday_label": "Dec 17"
+}
